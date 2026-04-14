@@ -1,0 +1,14 @@
+AI-Autonomous-Navigation/
+│
+├── assets/                 # Raw map images
+│   └── map_1.png           
+├── outputs/                # Where we save screenshots/videos for GitHub
+├── src/                    # Source code directory
+│   ├── __init__.py
+│   ├── perception.py       # OpenCV vision logic
+│   ├── planner.py          # A* Path planning logic
+│   ├── simulation.py       # Pygame physics and rendering
+│   └── main.py             # Orchestrator
+├── requirements.txt        # Library dependencies
+├── README.md               # GitHub documentation
+└── .gitignore              # Files to hide from Git
